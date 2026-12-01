@@ -1,0 +1,7 @@
+ai-env/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+test_ollama.py
+test_research.py
